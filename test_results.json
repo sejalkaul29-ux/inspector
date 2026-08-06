@@ -1,0 +1,222 @@
+[
+  {
+    "file": "2013-app2.pdf",
+    "size": "406.7 KB",
+    "type": "text_based",
+    "confidence": 0.875,
+    "md_chars": 30062,
+    "ms": "60.1",
+    "snippet": "|Date|Procurement Title|PE|Bidder|Amount|| |---|---|---|---|---|---| |JAN|||||| |1|8/1|Procurement of Criticals Spare Parts for Engine Maintenance on Mahe|PUC|Wartsila Eastern Africa Ltd|Euro97,922.30",
+    "error": null
+  },
+  {
+    "file": "accessory_building_permit_prose_frame.pdf",
+    "size": "291.1 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 6686,
+    "ms": "14.9",
+    "snippet": "# CITY OF DALLAS CENTER  ## ACCESSORY BUILDING PERMIT APPLICATION  1502 Walnut Street, PO Box 396, 50063 | Office: 515‐992‐3725 Fax: 515‐992‐3764 email: <u>cityhall@dallascenter.com</u> | Website: www",
+    "error": null
+  },
+  {
+    "file": "bare_name_struct.pdf",
+    "size": "1.8 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 54,
+    "ms": "0.6",
+    "snippet": "# Test Heading  ``` print('hello') print('world') ``` ",
+    "error": null
+  },
+  {
+    "file": "bits_pilani_feedback.pdf",
+    "size": "6067.0 KB",
+    "type": "text_based",
+    "confidence": 0.875,
+    "md_chars": 1311304,
+    "ms": "48030.4",
+    "snippet": "### Annexure-1.1  #### <u>B 1.1)</u>  #### UNDERGRADUATE PROGRAMS  #### 1. B.E.(Biotechnology) 2. B.E.(Chemical)  #### 3. B.E.(Civil) 4. B.E.(Computer Science)  #### 5. B.E.(Electrical and Electronics",
+    "error": null
+  },
+  {
+    "file": "encrypted-secret123.pdf",
+    "size": "301.6 KB",
+    "type": "ERROR",
+    "confidence": null,
+    "md_chars": 0,
+    "ms": "0",
+    "snippet": "",
+    "error": "PDF is encrypted"
+  },
+  {
+    "file": "firecrawl_docs_tagged.pdf",
+    "size": "62.5 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 11118,
+    "ms": "9.0",
+    "snippet": "# Firecrawl API Documentation  Firecrawl transforms websites into clean, LLM-ready data through a single API call. It handles JavaScript rendering, proxy rotation, anti-bot mechanisms, and rate limiti",
+    "error": null
+  },
+  {
+    "file": "forecast_table_chart.pdf",
+    "size": "58.4 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 906,
+    "ms": "2.5",
+    "snippet": "||A|B|C|D|E| |---|---|---|---|---|---| |1|time|observed|Forecast(observed)|L ower C onfiden ce Boun d(obser ved)|Upper C onfiden ce Bound(obser ved)| |2|0|13|||| |3|1|12|||| |4|2|13.5|||| |5|3|15|||| ",
+    "error": null
+  },
+  {
+    "file": "government_positions_women.pdf",
+    "size": "41.0 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 1373,
+    "ms": "3.2",
+    "snippet": "## 12 Encinas Franco and Laguna  **Table 1: Percentage of Government Positions Held by Women During the**  ## Presidencies of Corazon Aquino and Fidel Ramos  |Government Position|No. of Seats|Aquino A",
+    "error": null
+  },
+  {
+    "file": "greencomp_competence.pdf",
+    "size": "210.2 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 2471,
+    "ms": "6.6",
+    "snippet": "organizations to navigate successfully the global digital economy. Finally each of the identified competences, within the Framework will correspond to the different e-learning modules (PR2) and e-game",
+    "error": null
+  },
+  {
+    "file": "multiline_indent_cell_rect_grid.pdf",
+    "size": "1623.4 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 336475,
+    "ms": "728.0",
+    "snippet": "# CIS Microsoft Edge Benchmark  ### v1.1.0 - 09-19-2022  # Terms of Use  Please see the below link for our current terms of use: [https://www.cisecurity.org/cis-securesuite/cis-securesuite-membership-",
+    "error": null
+  },
+  {
+    "file": "nexo-price-en.pdf",
+    "size": "47.3 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 7941,
+    "ms": "9.7",
+    "snippet": "본 가격표는 국내 거주 중인 외국인을 위한 한국어 가격표의 비공식 번역본입니다. ※ The post-tax benefit sales price is provided for your reference only, reflecting the current tax benefits and eco-friendly vehicle individual consumption",
+    "error": null
+  },
+  {
+    "file": "p1244-1996.pdf",
+    "size": "36.7 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 8023,
+    "ms": "8.4",
+    "snippet": "Department of the Treasury **Internal Revenue Service**  # Publication 1244  (Rev. July 1996)  # Employee’s Daily Record of Tips  # and Report to Employer  ### This publication contains:  **Form 4070A",
+    "error": null
+  },
+  {
+    "file": "real-estate-pricing.pdf",
+    "size": "75.6 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 6376,
+    "ms": "13.0",
+    "snippet": "# HowShould CommercialRealEstate  # BePriced?  *Commercial real estate pricing* **C O M M E R C I A L R E A L E S T A T E** pricingisliketheweather:everyonetalks *needs disciplined and systematic*abou",
+    "error": null
+  },
+  {
+    "file": "shifted_cipher_tounicode.pdf",
+    "size": "117.8 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 3032,
+    "ms": "6.2",
+    "snippet": "3FFQ&  -'V  .'R  .'S  .'T  .'U  .'V  .'W  .'X  .'Y  .'Z *'R *'S *'T  *'U *'V *'W *'X  *'Y  *'Z  *'[ *'  *']  *'  *' *' *'a  *'b  *'c *'d  8VceZWZTReVW9VdZXReZdhZeYcVdaVTeeHVcZVd8EcVWVccVUHeT<u>:iYZSZe",
+    "error": null
+  },
+  {
+    "file": "shinagawa_identity_h.pdf",
+    "size": "50.3 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 0,
+    "ms": "2.6",
+    "snippet": "(none)",
+    "error": null
+  },
+  {
+    "file": "td9264.pdf",
+    "size": "25.5 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 13855,
+    "ms": "12.3",
+    "snippet": "||||(e) [Reserved]. For further guidance, see §1.1563-3T(e)(1). Par. 50. Section 1.1563-3T is added to read as follows: §1.1563-3T Rules for determining stock ownership (temporary). (a) through (d)(2)",
+    "error": null
+  },
+  {
+    "file": "thermo-freon12.pdf",
+    "size": "13.7 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 5693,
+    "ms": "6.2",
+    "snippet": "##### Technical Information  ## l T-12 SI  ##### DuPont Fluorochemicals  #### Thermodynamic Properties  **of** ®  # Freon 12  ##### (R-12)  ##### Technical Information Technical Information  **®** **T",
+    "error": null
+  },
+  {
+    "file": "tnagriculture_06_12.pdf",
+    "size": "82.1 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 2053,
+    "ms": "10.5",
+    "snippet": "## VI. 12 : DISTRICT WISE PRODUCTION OF SPICES AND CONDIMENTS 2019-20.  ## (Prodn. in Tonnes)  ## CARDAMOM PRODN.  |S.|DISTRICT||RED CHILLIES|||GINGER||PEPPER||TURMERIC||TAMARIND|| |---|---|---|---|--",
+    "error": null
+  },
+  {
+    "file": "upstage_key_functions.pdf",
+    "size": "245.6 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 3181,
+    "ms": "5.0",
+    "snippet": "## Introduction of product services and key features  # Key Functions by Main Service Flow  |Service Stage|Function Name|Explanation|Expected Benefit| |---|---|---|---| |1. Project creation|Project cr",
+    "error": null
+  },
+  {
+    "file": "wired_header_data_misalign.pdf",
+    "size": "155.5 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 522,
+    "ms": "3.7",
+    "snippet": "## Arnés en la Cabina  |Item|EAN|Nombre|Cant| |---|---|---|---| |1|7701023403016|Arnés Eléctrico Frontal|1| |2|7701023402996|Arnés Eléctrico del Motor|1| |3|PLU|Arnés Eléctrico del Piso|1| |4|77010234",
+    "error": null
+  },
+  {
+    "file": "wireless_dense_no_rects.pdf",
+    "size": "43.9 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 1538,
+    "ms": "1.7",
+    "snippet": "# C Additional Information  We present additional information for the sake of space in the main paper.  **Filtered task names.** We present task names we use to filter FLAN dervied datasets such as Op",
+    "error": null
+  },
+  {
+    "file": "wireless_two_col_no_rects.pdf",
+    "size": "39.3 KB",
+    "type": "text_based",
+    "confidence": 1.0,
+    "md_chars": 2127,
+    "ms": "3.7",
+    "snippet": "|Year|3-Year|5-Year|7-Year| |---|---|---|---| |1|33.0%|20.00%|14.29%| |2|44.45%|32.00%|24.49%| |3|14.81%|19.20%|17.49%| |4 5 6|7.41%|11.52% 11.52% 5.76%|12.49% 8.93% 8.93%| |7|||8.93%| |8|||4.46%|  Su",
+    "error": null
+  }
+]
